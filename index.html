@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guru ❤️</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f8f8f8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.container{
+    background:#fff;
+    padding:30px;
+    width:350px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+h2{
+    color:#333;
+}
+
+button{
+    padding:10px 25px;
+    margin:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+#message{
+    margin-top:20px;
+    color:#444;
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Yrr kal tu call kregi? 🥺🙃</h2>
+
+<button onclick="yes()">Yes ❤️</button>
+<button onclick="no()">No 💔</button>
+
+<p id="message"></p>
+
+</div>
+
+<script>
+
+let count = 0;
+
+const msgs = [
+"Yrr kyu nii baat krne mai kya jata 🫣",
+"Please ek baar soch le... 🥺",
+"Itna bhi gussa mat ho yrr 🙃",
+"Bas thodi der baat kar lenge 😊",
+"Mana mat kar na... 😔",
+"Ek baar Yes bol de... ❤️",
+"Main wait kar raha hu... 🥹",
+"Ab to Yes bol do na... 😅"
+];
+
+function no(){
+    if(count < msgs.length){
+        document.getElementById("message").innerHTML = msgs[count];
+        count++;
+    }else{
+        document.getElementById("message").innerHTML =
+        "Main haar nahi maanunga 😅❤️ Please Yes bol do.";
+    }
+}
+
+function yes(){
+    document.getElementById("message").innerHTML =
+    "Thank u yrr, now I am happy 😊😅❤️";
+}
+
+</script>
+
+</body>
+</html>
