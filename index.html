@@ -48,10 +48,10 @@ button{
 
 <div class="container">
 
-<h2>Yrr kal tu call kregi? 🥺🙃</h2>
+<h2></h2>
 
-<button onclick="yes()">Yes ❤️</button>
-<button onclick="no()">No 💔</button>
+<button onclick="yes()">Yes </button>
+<button onclick="no()">No </button>
 
 <p id="message"></p>
 
@@ -62,29 +62,7 @@ button{
 let count = 0;
 
 const msgs = [
-"Yrr kyu nii baat krne mai kya jata 🫣",
-"Please ek baar soch le... 🥺",
-"Itna bhi gussa mat ho yrr 🙃",
-"Bas thodi der baat kar lenge 😊",
-"Mana mat kar na... 😔",
-"Ek baar Yes bol de... ❤️",
-"Main wait kar raha hu... 🥹",
-"Ab to Yes bol do na... 😅"
 ];
-
-function no(){
-    if(count < msgs.length){
-        document.getElementById("message").innerHTML = msgs[count];
-        count++;
-    }else{
-        document.getElementById("message").innerHTML =
-        "Main haar nahi maanunga 😅❤️ Please Yes bol do.";
-    }
-}
-
-function yes(){
-    document.getElementById("message").innerHTML =
-    "Thank u yrr, now I am happy 😊😅❤️";
 }
 
 </script>
